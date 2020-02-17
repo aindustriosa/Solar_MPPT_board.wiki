@@ -32,5 +32,21 @@
 | 5 | Vout |
 | 6 | Vin |
 
+## J9 
+| Pin #  | Function |
+| ------ | -------- |
+| 1 | nc |
+| 2 | RX* |
+| 3 | TX* |
+| 4 | GND |
+| 5 | +5V |
+| 6 | nc |
 
+*Dende o punto de vista do dispositivo a conectar
 
+## INx/OUTx
+| Pin #  | Function |
+| ------ | -------- |
+| 1 | GND |
+| 2 | +V |
+| 3 | Signal |
