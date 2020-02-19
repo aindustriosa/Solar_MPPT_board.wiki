@@ -2,6 +2,15 @@
 
 ![](https://github.com/aindustriosa/Solar_MPPT_board/blob/master/MPPT%20PCB/images/board_pinout.png)
 
+
+## Arduino Nano (orientación) 
+| Pin #  | Function |
+| ------ | -------- |
+| 1 | TX1 |
+| 2 | RX0 |
+| .. | .. |
+| 30 | Vin |
+
 ## JP1
 | Pin #  | Function |
 | ------ | -------- |
